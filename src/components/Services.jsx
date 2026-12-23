@@ -1,4 +1,6 @@
 
+import { Link } from "react-router-dom";
+
 const services = [
   {
     number: "01",
@@ -70,13 +72,18 @@ function Services() {
                 ))}
               </div>
 
-              <a href="#contacts" className="service-card__link">
-                Обсудить задачу <span>↗</span>
-              </a>
+              <Link to="/activities" className="service-card__link">
+                Узнать подробнее <span>↗</span>
+              </Link>
 
             </article>
           ))}
         </div>
+          <div className="services__footer">
+          <Link to="/contacts" className="services__button">
+            Обсудить ваш проект <span>↗</span>
+          </Link>
+</div>
 
       </div>
     </section>

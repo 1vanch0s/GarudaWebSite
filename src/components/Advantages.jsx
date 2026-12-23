@@ -1,32 +1,33 @@
+import { Link } from "react-router-dom";
 
 const advantages = [
   {
     number: "01",
-    title: "Международная сеть контактов",
+    title: "Погружаемся в задачу",
     description:
-      "Используем партнёрские связи в России и за рубежом для поиска возможностей и развития делового сотрудничества.",
+      "Изучаем цели компании, особенности бизнеса и ожидания от международного проекта. Определяем ключевые вопросы, которые предстоит решить.",
     icon: "◎",
   },
   {
     number: "02",
-    title: "Комплексное сопровождение",
+    title: "Изучаем рынок и возможности",
     description:
-      "Помогаем на разных этапах международного проекта: от исследования рынка до организации деловых контактов.",
-    icon: "↗",
-  },
-  {
-    number: "03",
-    title: "Аналитика и экспертиза",
-    description:
-      "Изучаем зарубежные рынки, анализируем целевую аудиторию и помогаем оценивать перспективы развития.",
+      "Анализируем целевые рынки, отраслевую среду и потенциальных партнёров. Формируем представление о возможностях и условиях работы.",
     icon: "⌕",
   },
   {
-    number: "04",
-    title: "Индивидуальные решения",
+    number: "03",
+    title: "Формируем план действий",
     description:
-      "Учитываем специфику бизнеса, цели и особенности проекта, формируя подходящие варианты сотрудничества.",
+      "Подбираем необходимые инструменты, определяем направления взаимодействия и формируем последовательность дальнейших шагов.",
     icon: "◇",
+  },
+  {
+    number: "04",
+    title: "Сопровождаем реализацию",
+    description:
+      "Координируем взаимодействие участников проекта, поддерживаем деловые контакты и помогаем решать организационные вопросы.",
+    icon: "↗",
   },
 ];
 
@@ -34,46 +35,64 @@ function Advantages() {
   return (
     <section className="advantages" id="advantages">
       <div className="container">
-
         <div className="advantages__heading">
-          <span className="section-label">
-            НАШ ПОДХОД
-          </span>
-
+          <span className="section-label">ПОДХОД К СОТРУДНИЧЕСТВУ</span>
           <h2>
-            Международные задачи.
-            <span> Продуманные решения.</span>
+            От задачи
+            <span> к реализации проекта</span>
           </h2>
-
           <p>
-            Объединяем деловые связи, отраслевую экспертизу
-            и аналитический подход для реализации
-            международных проектов.
+            Выстраиваем работу последовательно: разбираемся
+            в потребностях бизнеса, изучаем возможности рынка
+            и помогаем организовать реализацию международных
+            инициатив.
           </p>
         </div>
 
         <div className="advantages__grid">
-          {advantages.map((item) => (
-            <article className="advantage-card" key={item.number}>
+          {/* Декоративная дорожка, соединяющая этапы */}
+          <svg
+            className="advantages__path"
+            viewBox="0 0 1200 260"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M150 170 C260 170 280 75 450 75 S650 170 750 170 S950 75 1050 75"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeDasharray="5 9"
+              strokeLinecap="round"
+            />
 
+            <circle cx="150" cy="170" r="5" />
+            <circle cx="450" cy="75" r="5" />
+            <circle cx="750" cy="170" r="5" />
+            <circle cx="1050" cy="75" r="5" />
+          </svg>
+
+          {advantages.map((item, index) => (
+            <article
+              className={`advantage-card advantage-card--step-${index + 1}`}
+              key={item.number}
+            >
               <div className="advantage-card__top">
-                <span className="advantage-card__number">
-                  {item.number}
-                </span>
-
-                <span className="advantage-card__icon">
-                  {item.icon}
-                </span>
+                <span className="advantage-card__number">{item.number}</span>
+                <span className="advantage-card__icon">{item.icon}</span>
               </div>
 
               <h3>{item.title}</h3>
-
               <p>{item.description}</p>
-
             </article>
           ))}
         </div>
 
+        <div className="advantages__footer">
+          <Link to="/cooperation" className="advantages__link">
+            Подробнее о сотрудничестве <span>↗</span>
+          </Link>
+        </div>
       </div>
     </section>
   );

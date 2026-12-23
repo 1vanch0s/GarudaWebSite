@@ -32,3 +32,12 @@ img {
 section {
   position: relative;
 }
+
+body {
+  background-color: #071827;
+  background-image: url("/images/aboutbg.png");
+  background-position: center -400px;
+  background-size: 100% auto;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+}

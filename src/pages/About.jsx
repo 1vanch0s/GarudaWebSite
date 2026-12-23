@@ -7,15 +7,17 @@ function About() {
       <section className="about-company">
         <div className="container">
           <div className="about-company__content">
-            <span className="section-label">Компания</span>
+            <span className="section-label">О КОМПАНИИ</span>
+
             <h1>Гаруда Солюшн</h1>
 
             <p>
-              Консалтинговая организация с разветвленной сетью партнеров
-              в России и за ее пределами. Мы объединяем усилия деловых,
-              общественных и политических структур с целью успешной
-              реализации проектов любой сложности, оказываем деловое
-              сопровождение инициативам партнеров.
+              Garuda Solution — консалтинговая организация,
+              объединяющая деловые связи, отраслевую экспертизу
+              и международное партнёрство. Мы работаем с компаниями
+              и организациями в России и за её пределами, помогая
+              развивать международные проекты и реализовывать
+              деловые инициативы.
             </p>
           </div>
         </div>
@@ -25,13 +27,15 @@ function About() {
       <section className="about-positioning">
         <div className="container">
           <div className="about-section-heading">
-            <span className="section-label">Наш подход</span>
-            <h2>Позиционирование</h2>
+            <span className="section-label">НАШИ ВОЗМОЖНОСТИ</span>
+
+            <h2>Объединяем экспертизу и международные связи</h2>
 
             <p>
-              Стремимся к надежному и взаимовыгодному сотрудничеству,
-              формируя бизнес-проекты на международных рынках,
-              используя наработанные решения и стратегии.
+              В основе нашей работы — понимание задач бизнеса,
+              аналитический подход и взаимодействие с зарубежными
+              партнёрами. Это позволяет находить решения с учётом
+              целей и особенностей каждого проекта.
             </p>
           </div>
 
@@ -40,15 +44,19 @@ function About() {
             {/* Карточка 1 */}
             <article className="about-feature-card">
               <div className="about-feature-card__image">
-                <img src="/images/photo1.png" alt="" />
+                <img src="/images/photo1.png" alt="Компетенции и партнёрская сеть" />
               </div>
 
               <div className="about-feature-card__content">
-                <span className="section-label">01 / Компетенции</span>
-                <h3>Компетенции и партнеры</h3>
+                <span className="section-label">01 / КОМПЕТЕНЦИИ</span>
+
+                <h3>Экспертиза и партнёрская сеть</h3>
+
                 <p>
-                  Предлагаем широкие компетенции, аналитические
-                  инструменты и надежных зарубежных партнеров.
+                  Объединяем профессиональные компетенции,
+                  аналитические инструменты и сеть зарубежных
+                  партнёров для решения задач международного
+                  развития бизнеса.
                 </p>
               </div>
             </article>
@@ -56,16 +64,19 @@ function About() {
             {/* Карточка 2 */}
             <article className="about-feature-card about-feature-card--reverse">
               <div className="about-feature-card__image">
-                <img src="/images/photo2.png" alt="" />
+                <img src="/images/photo2.png" alt="Индивидуальный подход к проектам" />
               </div>
 
               <div className="about-feature-card__content">
-                <span className="section-label">02 / Подход</span>
-                <h3>Индивидуальный подход</h3>
+                <span className="section-label">02 / ПОДХОД</span>
+
+                <h3>Решения под задачи бизнеса</h3>
+
                 <p>
-                  Обеспечиваем индивидуальный подход и формируем
-                  исключительные предложения исходя из целей
-                  и потребностей Заказчика.
+                  Учитываем цели, потребности и особенности
+                  каждого заказчика. Формируем индивидуальные
+                  предложения и подбираем инструменты
+                  для реализации конкретных инициатив.
                 </p>
               </div>
             </article>
@@ -79,13 +90,15 @@ function About() {
         <div className="container">
 
           <div className="about-section-heading">
-            <span className="section-label">Наша цель</span>
-            <h2>Миссия</h2>
+            <span className="section-label">НАША МИССИЯ</span>
+
+            <h2>Создаём условия для развития совместных проектов</h2>
 
             <p>
-              Поддерживать рост и развитие совместных проектных инициатив.
-              Предлагать комплексные решения для достижения ключевых целей
-              и задач Вашего бизнеса.
+              Наша задача — поддерживать международные инициативы,
+              помогать находить возможности для сотрудничества
+              и предлагать комплексные решения для достижения
+              целей бизнеса.
             </p>
           </div>
 
@@ -94,15 +107,19 @@ function About() {
             {/* Карточка 3 */}
             <article className="about-feature-card">
               <div className="about-feature-card__image">
-                <img src="/images/photo3.png" alt="" />
+                <img src="/images/photo3.png" alt="Понимание международных рынков" />
               </div>
 
               <div className="about-feature-card__content">
-                <span className="section-label">03 / Экспертиза</span>
-                <h3>Глубокое понимание рынков</h3>
+                <span className="section-label">03 / ЭКСПЕРТИЗА</span>
+
+                <h3>Понимание международных рынков</h3>
+
                 <p>
-                  Используем глубокое понимание рынков,
-                  административные ресурсы и возможности для развития.
+                  Изучаем особенности зарубежных рынков,
+                  деловую среду и условия взаимодействия.
+                  Используем накопленный опыт и партнёрские
+                  возможности для развития проектов.
                 </p>
               </div>
             </article>
@@ -110,16 +127,19 @@ function About() {
             {/* Карточка 4 */}
             <article className="about-feature-card about-feature-card--reverse">
               <div className="about-feature-card__image">
-                <img src="/images/photo4.png" alt="" />
+                <img src="/images/photo4.png" alt="Стратегическое сотрудничество" />
               </div>
 
               <div className="about-feature-card__content">
-                <span className="section-label">04 / Партнерство</span>
-                <h3>Стратегическое сотрудничество</h3>
+                <span className="section-label">04 / ПАРТНЁРСТВО</span>
+
+                <h3>Долгосрочное сотрудничество</h3>
+
                 <p>
-                  Наша цель — поддерживать стратегическое сотрудничество
-                  в различных секторах экономики, способствуя устойчивому
-                  развитию деловых игроков.
+                  Выстраиваем взаимодействие между деловыми
+                  партнёрами и организациями, поддерживая
+                  совместные инициативы и развитие
+                  международных деловых связей.
                 </p>
               </div>
             </article>

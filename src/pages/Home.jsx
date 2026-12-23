@@ -7,7 +7,7 @@ import ContactForm from "../components/ContactForm";
 
 function Home() {
   return (
-    <main>
+    <main className="home-page">
       <Hero />
       <Quiz />
       <Services />

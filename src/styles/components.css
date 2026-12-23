@@ -1,5 +1,6 @@
 /* HEADER */
 
+
 .header {
   width: 100%;
   padding: 24px 0;
@@ -74,12 +75,11 @@
   display: flex;
   align-items: center;
   background:
-    radial-gradient(
-      ellipse at 80% 45%,
-      rgba(36, 105, 160, 0.2),
-      transparent 45%
-    ),
-    #071827;
+  radial-gradient(
+    ellipse at 80% 45%,
+    rgba(36, 105, 160, 0.2),
+    transparent 45%
+  );
 }
 
 .hero__inner {
@@ -1784,4 +1784,350 @@
   .about-feature-card--reverse .about-feature-card__content {
     order: 2;
   }
+}
+
+
+.service-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.service-card__contact {
+  color: var(--text-secondary);
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.service-card__contact:hover {
+  color: #ffffff;
+}
+
+
+/* Нижняя кнопка блока услуг */
+
+.services__footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 45px;
+}
+
+.services__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 30px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #142a47;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.services__button:hover {
+  background: #dce8f5;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .services__footer {
+    margin-top: 30px;
+  }
+
+  .services__button {
+    width: 100%;
+  }
+}
+
+
+
+.advantages__footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.advantages__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background: #ffffff;
+  color: #142a47;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.advantages__link:hover {
+  background: #dce8f5;
+  color: #142a47;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =================================
+   COOPERATION PAGE — NEW ELEMENTS
+================================= */
+
+.cooperation-intro {
+  padding: 110px 0 80px;
+}
+
+.cooperation-intro h1 {
+  max-width: 850px;
+  margin: 16px 0 24px;
+}
+
+.cooperation-intro h1 span,
+.cooperation-section__header h2 span,
+.cooperation-cta h2 span {
+  color: var(--accent);
+}
+
+.cooperation-intro p {
+  max-width: 760px;
+  color: var(--text-secondary);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Вводное описание направления */
+
+.cooperation-section__description {
+  margin-bottom: 30px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Чередование секций */
+
+.cooperation-section--alternate {
+  padding-top: 60px;
+}
+
+.cooperation-areas .cooperation-section {
+  padding-bottom: 80px;
+}
+
+/* Финальный CTA */
+
+.cooperation-cta {
+  padding: 90px 0 110px;
+}
+
+.cooperation-cta__content {
+  max-width: 800px;
+  padding: 55px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.cooperation-cta h2 {
+  margin: 16px 0 20px;
+}
+
+.cooperation-cta p {
+  max-width: 650px;
+  margin-bottom: 30px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.cooperation-cta__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px 30px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #142a47;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.cooperation-cta__button:hover {
+  background: #dce8f5;
+  transform: translateY(-3px);
+}
+
+/* Адаптивность */
+
+@media (max-width: 768px) {
+  .cooperation-intro {
+    padding: 70px 0 50px;
+  }
+
+  .cooperation-intro p {
+    font-size: 15px;
+  }
+
+  .cooperation-areas .cooperation-section {
+    padding-bottom: 55px;
+  }
+
+  .cooperation-section--alternate {
+    padding-top: 30px;
+  }
+
+  .cooperation-cta {
+    padding: 50px 0 70px;
+  }
+
+  .cooperation-cta__content {
+    padding: 28px;
+  }
+
+  .cooperation-cta__button {
+    width: 100%;
+  }
+}
+
+/* Дорожка этапов сотрудничества */
+
+.advantages__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+  min-height: 330px;
+  padding-bottom: 70px;
+}
+
+.advantages__path {
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 260px;
+  overflow: visible;
+  color: var(--accent);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.advantages__path circle {
+  fill: var(--accent);
+  stroke: #142a47;
+  stroke-width: 3px;
+}
+
+.advantage-card {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+/* Шахматное расположение карточек */
+
+.advantage-card--step-1,
+.advantage-card--step-3 {
+  transform: translateY(70px);
+}
+
+.advantage-card--step-2,
+.advantage-card--step-4 {
+  transform: translateY(0);
+}
+
+/* Адаптация для планшетов и телефонов */
+
+@media (max-width: 900px) {
+  .advantages__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-height: auto;
+    padding-bottom: 0;
+    row-gap: 24px;
+  }
+
+  .advantages__path {
+    display: none;
+  }
+
+  .advantage-card--step-1,
+  .advantage-card--step-2,
+  .advantage-card--step-3,
+  .advantage-card--step-4 {
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .advantages__grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+/* Единый фон главной страницы */
+
+.home-page {
+  background: transparent;
+}
+
+/* Делаем фоны секций прозрачными */
+
+.home-page .hero {
+  background:
+    radial-gradient(
+      ellipse at 80% 45%,
+      rgba(36, 105, 160, 0.2),
+      transparent 45%
+    );
+}
+
+.home-page .services {
+  background: rgba(11, 32, 50, 0.65);
+}
+
+.home-page .advantages {
+  background: rgba(7, 24, 39, 0.65);
+}
+
+.home-page .partners {
+  background: rgba(11, 32, 50, 0.65);
+}
+
+.home-page .contact {
+  background:
+    radial-gradient(
+      ellipse at 15% 50%,
+      rgba(36, 105, 160, 0.13),
+      transparent 45%
+    ),
+    rgba(11, 32, 50, 0.65);
+}
+
+/* Прозрачный фон футера */
+.footer {
+  background: transparent;
 }
